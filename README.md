@@ -7,3 +7,6 @@ Vite + React + Tailwind + PWA app for live scoring, pairings, and a leaderboard.
 ```bash
 npm install
 npm run dev
+
+npm run build
+npm run preview
